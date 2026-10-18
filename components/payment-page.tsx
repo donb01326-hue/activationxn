@@ -16,9 +16,9 @@ interface PaymentPageProps {
 
 const PAYMENT_DETAILS = {
   amount: "₦15,000",
-  accountNumber: "2090745515",
-  bankName: "KUDA MFB",
-  accountName: "EMMANUEL OLUWASEYIFUNMI OLAWOLE",
+  accountNumber: "9057327488",
+  bankName: "MONIEPOINT MFB",
+  accountName: "OMOYEMI OLAGUNDOYE",
 }
 
 export function PaymentPage({ onSubmit, onBack, isSaving = false, saveError = null }: PaymentPageProps) {
